@@ -3,13 +3,13 @@
 [general]
 name=Lazy by Design
 qgisMinimumVersion=3.22
-description=A collection of 24 core processing tools for GIS workflows - Hydrology, Terrain, Rainfall, Data, CAD, Imagery, Export, and more!
-version=1.12.1
-lastModified=2026-11-26
+description=A collection of 25 core processing tools for GIS workflows - Hydrology, Terrain, Rainfall, Data, CAD, Imagery, Export, and more!
+version=1.13.0
+lastModified=2026-12-03
 author=Lazy by Design (Sheldon Willie)
 email=sheldonwillie@duck.com
 
-about=Lazy by Design is a comprehensive QGIS Processing plugin that bundles 24 core processing algorithms (plus optional Super-Seeded tools):
+about=Lazy by Design is a comprehensive QGIS Processing plugin that bundles 25 core processing algorithms (plus optional Super-Seeded tools):
 
     🌊 Multi-Point Watershed Delineation v7.2 - Refactored layer organization with timestamped groups
     🚑 Emergency Vector Edit Rescue v3.1 - Fixed crash (NameError P-16), FID-stable in-buffer sliver/hole ops (P-17), accurate post-processing counts (P-18)
@@ -29,6 +29,7 @@ about=Lazy by Design is a comprehensive QGIS Processing plugin that bundles 24 c
     🚀 Advanced Catchment Report v2.6 - Comprehensive hydrological analysis
     📁 DXF/DWG Importer v3.3 - Standalone CAD import with LibreDWG + ODA fallback
     🛰️ Multi-Source Imagery Downloader v3.6 - NGI 50k topo source + working download-level auto-fallback
+    🗺️ CDNGI 50K SharePoint Imagery Clip - Stream & clip 1:50 000 topo mosaic tiles via SharePoint/OneDrive byte-range requests or local folder
     🌍 Lazy KML Exporter v5.2-perf - Full KML export with QGIS symbology
     📦 Vector Tiles Downloader - Download and convert MVT/PBF vector tiles
     ⏹️ Polygon Overlay Merge v1.1 - Overlay-priority polygon merge
@@ -53,6 +54,12 @@ experimental=False
 deprecated=False
 
 changelog=
+    1.13.0 (2026-12-03) - CDNGI 50K SharePoint Imagery Clip
+    - NEW: CDNGI 50K SharePoint Imagery Clip - Streams and clips South African CDNGI 1:50 000 topo imagery directly from an anonymous OneDrive/SharePoint folder (or local/UNC mosaic) via HTTP byte-range requests
+    - Smart Tile Selection: Reads or caches raster headers and intersects AOIs in the imagery's own CRS so seam-straddling areas include all intersecting tiles
+    - Flexible AOI & Cutline: Accepts polygon mask layers or extents with optional metric buffer and cutline masking
+    - Output Options: Supports 5m 1:50 000 basemap, native, or custom pixel sizes; WEBP q90, JPEG q90, or lossless DEFLATE Cloud-Optimised GeoTIFF output with overviews
+
     1.12.1 (2026-11-26) - GEDTM Default Resampling Update
     - GEDTM 30m Downloader: Set Nearest Neighbour as the default resampling method
 
