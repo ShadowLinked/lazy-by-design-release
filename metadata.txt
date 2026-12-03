@@ -4,7 +4,7 @@
 name=Lazy by Design
 qgisMinimumVersion=3.22
 description=A collection of 25 core processing tools for GIS workflows - Hydrology, Terrain, Rainfall, Data, CAD, Imagery, Export, and more!
-version=1.13.0
+version=1.13.1
 lastModified=2026-12-03
 author=Lazy by Design (Sheldon Willie)
 email=sheldonwillie@duck.com
@@ -54,6 +54,9 @@ experimental=False
 deprecated=False
 
 changelog=
+    1.13.1 (2026-12-03) - CDNGI 50K Background Source Update
+    - CDNGI 50K SharePoint Imagery Clip: Hid SharePoint source URL parameter from the user UI so the managed link runs silently in the background
+
     1.13.0 (2026-12-03) - CDNGI 50K SharePoint Imagery Clip
     - NEW: CDNGI 50K SharePoint Imagery Clip - Streams and clips South African CDNGI 1:50 000 topo imagery directly from an anonymous OneDrive/SharePoint folder (or local/UNC mosaic) via HTTP byte-range requests
     - Smart Tile Selection: Reads or caches raster headers and intersects AOIs in the imagery's own CRS so seam-straddling areas include all intersecting tiles
