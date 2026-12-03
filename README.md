@@ -6,7 +6,8 @@ A collection of **25 core Processing algorithms** for GIS workflows.
 
 | Status            | Version        | Lines of Code | Delta      | Load Time  | Notes                                                                 |
 | ----------------- | -------------- | ------------- | ---------- | ---------- | --------------------------------------------------------------------- |
-| **Current**       | v1.13.0        | ~38,100       | ~+1,400 LOC| 0.041 secs | CDNGI 50K SharePoint Imagery Clip — byte-range mosaic streaming & clip |
+| **Current**       | v1.13.1        | ~38,100       | ~0 LOC     | 0.041 secs | CDNGI 50K Clip: managed SharePoint URL moved to background (hidden)   |
+| Prior             | v1.13.0        | ~38,100       | ~+1,400 LOC| 0.041 secs | CDNGI 50K SharePoint Imagery Clip — byte-range mosaic streaming & clip |
 | Prior             | v1.12.1        | ~36,700       | ~0 LOC     | 0.041 secs | GEDTM 30m Downloader: Nearest Neighbour set as default resampling     |
 | Prior             | v1.12.0        | ~36,700       | ~+600 LOC  | 0.041 secs | GEDTM 30m DEM Downloader — stream & extract global ensemble DTM via COG range requests |
 | Prior             | v1.11.2        | ~36,100       | ~0 LOC     | 0.041 secs | Moved Orphan Cleaner & Terrain Styler to SS group; CURVENO field for PCSWMM; removed SS tools from toolbar icons |
@@ -129,6 +130,11 @@ The plugin includes both the **Standard v7.2-v7.4** and **Smart v7.4+ (Resample)
 - Seamless integration with QGIS project structure
 
 ## 📝 Version History
+
+### 1.13.1 (2026-12-03)
+- **CDNGI 50K SharePoint Imagery Clip**: Hid the SharePoint source URL from the user dialog so the managed source link is handled silently in the background
+
+---
 
 ### 1.13.0 (2026-12-03)
 - **NEW: CDNGI 50K SharePoint Imagery Clip**: Stream and clip South African CDNGI 1:50 000 topo imagery from an anonymous OneDrive/SharePoint folder (or local/UNC folder) via HTTP byte-range requests
