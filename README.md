@@ -6,7 +6,8 @@ A collection of **25 core Processing algorithms** for GIS workflows.
 
 | Status            | Version        | Lines of Code | Delta      | Load Time  | Notes                                                                 |
 | ----------------- | -------------- | ------------- | ---------- | ---------- | --------------------------------------------------------------------- |
-| **Current**       | v1.13.1        | ~38,100       | ~0 LOC     | 0.041 secs | CDNGI 50K Clip: managed SharePoint URL moved to background (hidden)   |
+| **Current**       | v1.14.0        | ~38,200       | ~+100 LOC  | 0.041 secs | CDNGI Basemap Downloader — added 1:250K & 1:2M basemap sources        |
+| Prior             | v1.13.1        | ~38,100       | ~0 LOC     | 0.041 secs | CDNGI 50K Clip: managed SharePoint URL moved to background (hidden)   |
 | Prior             | v1.13.0        | ~38,100       | ~+1,400 LOC| 0.041 secs | CDNGI 50K SharePoint Imagery Clip — byte-range mosaic streaming & clip |
 | Prior             | v1.12.1        | ~36,700       | ~0 LOC     | 0.041 secs | GEDTM 30m Downloader: Nearest Neighbour set as default resampling     |
 | Prior             | v1.12.0        | ~36,700       | ~+600 LOC  | 0.041 secs | GEDTM 30m DEM Downloader — stream & extract global ensemble DTM via COG range requests |
@@ -78,7 +79,7 @@ Milestone: v1.6.6 crossed 16,000 lines of code (comments not included)
 | 📐 NN Point Spacing & TIN Interval Advisor v1.2 | Nearest-neighbour spacing analysis + LandXML TIN support (cell size from median triangle edge) with report-ready output | Terrain & Raster  |
 | 📐 Clip Raster by Mask (Grid Preserving)          | Masks raster cells outside polygon without warping or sub-pixel coordinate shift          | Terrain & Raster  |
 | 🌐 GEDTM 30m DEM Downloader                       | Stream and extract 30m Global Ensemble DTM via COG /vsicurl/ range requests with extent/mask clip and scaling | Terrain & Raster  |
-| 🗺️ CDNGI 50K SharePoint Imagery Clip             | Stream and clip 1:50 000 topo imagery mosaic from anonymous SharePoint/OneDrive or local folder via byte-range requests | Import & Export   |
+| 🗺️ CDNGI Basemap Downloader                       | Stream and clip 1:50K, 1:250K & 1:2M topo basemaps from managed cloud sources via byte-range requests | Import & Export   |
 | 🗄️ SS Group (optional)                          | Superseded scripts — toggle in Toolbar Settings (off by default) | Super-Seeded (SS) |
 
 ** **Backtracked** and rebuilt due to **an **error*
@@ -130,6 +131,13 @@ The plugin includes both the **Standard v7.2-v7.4** and **Smart v7.4+ (Resample)
 - Seamless integration with QGIS project structure
 
 ## 📝 Version History
+
+### 1.14.0 (2026-12-09)
+- **RENAMED & EXPANDED: CDNGI Basemap Downloader**: Renamed from `CDNGI 50K SharePoint Imagery Clip` (`lazybydesign:cdngi_basemap_downloader`) and expanded to support **1:50 000** (mosaic folder), **1:250 000** (basemap folder), and **1:2 000 000** (single-TIFF basemap) managed sources
+- **Scale-Aware Basemap Resolution**: Automatically selects 5 m (50K), 25 m (250K), or 200 m (2M) ground pixel resolution when using basemap detail mode
+- **Direct Single-TIFF Streaming**: Supports direct SharePoint TIFF links with `Content-Range` size extraction
+
+---
 
 ### 1.13.1 (2026-12-03)
 - **CDNGI 50K SharePoint Imagery Clip**: Hid the SharePoint source URL from the user dialog so the managed source link is handled silently in the background
