@@ -4,8 +4,8 @@
 name=Lazy by Design
 qgisMinimumVersion=3.22
 description=A collection of 25 core processing tools for GIS workflows - Hydrology, Terrain, Rainfall, Data, CAD, Imagery, Export, and more!
-version=1.13.1
-lastModified=2026-12-03
+version=1.14.0
+lastModified=2026-12-09
 author=Lazy by Design (Sheldon Willie)
 email=sheldonwillie@duck.com
 
@@ -29,7 +29,7 @@ about=Lazy by Design is a comprehensive QGIS Processing plugin that bundles 25 c
     🚀 Advanced Catchment Report v2.6 - Comprehensive hydrological analysis
     📁 DXF/DWG Importer v3.3 - Standalone CAD import with LibreDWG + ODA fallback
     🛰️ Multi-Source Imagery Downloader v3.6 - NGI 50k topo source + working download-level auto-fallback
-    🗺️ CDNGI 50K SharePoint Imagery Clip - Stream & clip 1:50 000 topo mosaic tiles via SharePoint/OneDrive byte-range requests or local folder
+    🗺️ CDNGI Basemap Downloader - Stream & clip 1:50K, 1:250K & 1:2M topo basemaps via managed cloud byte-range requests
     🌍 Lazy KML Exporter v5.2-perf - Full KML export with QGIS symbology
     📦 Vector Tiles Downloader - Download and convert MVT/PBF vector tiles
     ⏹️ Polygon Overlay Merge v1.1 - Overlay-priority polygon merge
@@ -54,6 +54,12 @@ experimental=False
 deprecated=False
 
 changelog=
+    1.14.0 (2026-12-09) - CDNGI Basemap Downloader (50K, 250K & 2M)
+    - RENAMED & EXPANDED: Renamed "CDNGI 50K SharePoint Imagery Clip" to "CDNGI Basemap Downloader" (lazybydesign:cdngi_basemap_downloader)
+    - Multi-Scale Managed Sources: Added CDNGI 1:250 000 basemap (folder) and CDNGI 1:2 000 000 basemap (single TIFF) alongside the 1:50 000 mosaic
+    - Scale-Aware Basemap Detail: Automatically applies 5 m (50K), 25 m (250K), or 200 m (2M) ground pixel size in basemap detail mode
+    - Direct Single-TIFF Streaming: Supports direct SharePoint TIFF links with Content-Range size inspection
+
     1.13.1 (2026-12-03) - CDNGI 50K Background Source Update
     - CDNGI 50K SharePoint Imagery Clip: Hid SharePoint source URL parameter from the user UI so the managed link runs silently in the background
 
